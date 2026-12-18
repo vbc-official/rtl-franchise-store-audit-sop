@@ -1,0 +1,17 @@
+{
+  "name": "rtl-franchise-store-audit-sop",
+  "displayName": "Kiểm tra tuân thủ tiêu chuẩn vận hành tại các cửa hàng nhượng quyền",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/rtl-franchise-store-audit-sop",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Kiểm tra tuân thủ tiêu chuẩn vận hành tại các cửa hàng nhượng quyền - Xây dựng bộ tiêu chuẩn kiểm tra (Store Audit Checklist) | AI Skill Bán lẻ & Chuỗi cung ứng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill rtl-franchise-store-audit-sop cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho rtl-franchise-store-audit-sop"
+  ]
+}
